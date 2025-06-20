@@ -115,21 +115,4 @@ Todos los cambios y la historia completa están en:
 
 ---
 
-## 10. Cómo contribuir o extender el backend
-
-- Crea nuevos DTOs validados para toda entrada de usuario.
-- Añade lógica solo en servicios, nunca en controladores.
-- Crea excepciones nuevas si necesitas gestionar errores distintos.
-- Sigue la convención de mensajes de error en español y respuestas `{ success, message, data }`.
-- Documenta en Swagger cada endpoint nuevo o modificado.
-- Añade tests unitarios y de integración para nuevas funcionalidades.
-
----
-
-## 11. Contacto y soporte
-
-Para dudas, bugs o mejoras, contacta con el equipo técnico o crea una issue en el repositorio.
-
----
-
 ### **¡Backend Muuki listo para crecer, mantener y escalar!**
