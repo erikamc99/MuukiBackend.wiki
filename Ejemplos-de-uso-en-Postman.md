@@ -280,3 +280,77 @@ Muestra las alertas actuales para ese espacio.
   ]
 }
 ```
+
+---
+
+### **¿Cómo hacer pruebas con Postman para los endpoints?**
+
+1. **Selecciona el método HTTP correcto**:
+
+   * `GET` para obtener datos
+   * `POST` para crear
+   * `PUT` para actualizar
+   * `DELETE` para eliminar
+
+2. **Copia el endpoint** tal como aparece en la documentación (usa la ruta exacta y reemplaza los parámetros dinámicos como `{spaceId}` o `{animalId}` por sus valores reales).
+
+3. **Si requiere autenticación**, ve a la pestaña **Authorization** en Postman y elige `Bearer Token`.
+
+   * En el campo **Token**, pega el valor obtenido en el login (`<JWT_TOKEN>`).
+
+4. **Si el endpoint necesita un body** (`POST` y `PUT`), ve a la pestaña **Body** y selecciona **raw**, elige tipo **JSON**, y pega el ejemplo correspondiente.
+
+5. **Presiona Send** y observa la respuesta.
+
+   * Las respuestas en los ejemplos muestran el formato esperado.
+
+---
+
+### **Ejemplos para los diferentes tipos de endpoint**
+
+* **GET**
+  Solo necesitas el endpoint y, si requiere auth, el token:
+
+  ```
+  GET /api/animals
+  Authorization: Bearer <JWT_TOKEN>
+  ```
+
+* **POST**
+  Especifica body en JSON y el token:
+
+  ```
+  POST /api/animals/{spaceId}
+  Body: { ... }
+  Authorization: Bearer <JWT_TOKEN>
+  ```
+
+* **PUT**
+  Similar a POST, pero para actualizar:
+
+  ```
+  PUT /api/animals/{animalId}
+  Body: { ... }
+  Authorization: Bearer <JWT_TOKEN>
+  ```
+
+* **DELETE**
+  No necesitas body, solo endpoint y token:
+
+  ```
+  DELETE /api/animals/{animalId}
+  Authorization: Bearer <JWT_TOKEN>
+  ```
+
+---
+
+### **¿Cómo saber qué poner en el body y qué parámetros usar?**
+
+* **En la documentación anterior**, en la tabla de endpoints, puedes ver para cada ruta:
+
+  * Qué método HTTP usar.
+  * Si necesitas pasar parámetros (`{spaceId}`, `{animalId}`, etc.).
+  * Si necesitas enviar un JSON (para crear/actualizar).
+  * Si necesita autenticación.
+
+* **Si tienes dudas sobre el formato exacto del body**, usa los ejemplos anteriores y cambia solo los valores y los campos necesarios según el endpoint.
