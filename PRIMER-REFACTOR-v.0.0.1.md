@@ -112,7 +112,3 @@ El objetivo ha sido modernizar, optimizar y desacoplar la lógica de negocio sig
 
 Todos los cambios y la historia completa están en:  
 [MuukiBackend/tree/v0.0.1](https://github.com/erikamc99/MuukiBackend/tree/v0.0.1)
-
----
-
-### **¡Backend Muuki listo para crecer, mantener y escalar!**
