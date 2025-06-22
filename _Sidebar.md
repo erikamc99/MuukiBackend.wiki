@@ -1,7 +1,9 @@
 # Índice
 
 - [Inicio](Home)
-- [Endpoints](https://github.com/erikamc99/MuukiBackend/wiki/Lista-y-explicación-de-endpoints)
+- Endpoints
+- [Lista y explicación de endpoints](https://github.com/erikamc99/MuukiBackend/wiki/Lista-y-explicación-de-endpoints)
+- [Ejemplos de uso en Postman](https://github.com/erikamc99/MuukiBackend/wiki/Ejemplos-de-uso-en-Postman)
 - Refactor v.0.0.1
 >- [Refactor inicial](https://github.com/erikamc99/MuukiBackend/wiki/PRIMER-REFACTOR-v.0.0.1)
 >- [Refactor de Usuario, JWT y Excepciones](https://github.com/erikamc99/MuukiBackend/wiki/REFACTOR-de-Usuario,-JWT-y-Excepciones-v.0.0.1)
