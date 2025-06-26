@@ -1,6 +1,7 @@
 # Índice
 
 - [Inicio](Home)
+- [User Stories](https://github.com/erikamc99/MuukiBackend/wiki/Historias-de-usuario)
 - Endpoints
 >- [Lista y explicación de endpoints](https://github.com/erikamc99/MuukiBackend/wiki/Lista-y-explicación-de-endpoints)
 >- [Ejemplos de uso en Postman](https://github.com/erikamc99/MuukiBackend/wiki/Ejemplos-de-uso-en-Postman)
